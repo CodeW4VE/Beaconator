@@ -209,7 +209,10 @@ public final class Keys {
 		}
 
 		if (triggered(TOGGLE_EDIT)) {
-			if (!PlanManager.hasPlan()) {
+			if (!BeaconatorConfig.get().enabled) {
+				PlanManager.setEditMode(false);
+				PlanManager.actionBar(Lang.c("master.off"));
+			} else if (!PlanManager.hasPlan()) {
 				PlanManager.actionBar(Component.literal(
 						"No plan yet. " + describe(OPEN_SCREEN) + " opens the screen."));
 			} else {

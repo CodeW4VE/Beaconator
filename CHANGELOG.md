@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.3.3
+
+**Off means off for the scroll wheel too.** With the mod switched off (`Mod: OFF` or `/bea off`)
+the edit mode key still turned edit mode on, and from then on the scroll wheel stopped changing
+hotbar slots and quietly grew or shrank the saved plan instead, with nothing drawn to show it.
+
+- While the mod is off the edit mode key does nothing but say the mod is off, and edit mode counts
+  as off, so the scroll wheel always goes back to the hotbar.
+- Saved plan format remains unchanged.
+
 ## 2.3.2
 
 - Added Minecraft 26.3 support, including native RenderPearl coverage faces, wireframes, beacon beams and water overlays.

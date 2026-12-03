@@ -90,8 +90,9 @@ public final class PlanManager {
 		rememberOpenPlan();
 	}
 
+	/** Off while the master switch is off, so a stray B cannot leave the wheel editing a plan nobody sees. */
 	public static boolean editMode() {
-		return editMode && plan != null;
+		return editMode && plan != null && BeaconatorConfig.get().enabled;
 	}
 
 	public static void setEditMode(boolean edit) {
